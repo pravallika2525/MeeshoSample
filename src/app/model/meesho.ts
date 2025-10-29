@@ -1,0 +1,30 @@
+export class Meesho {
+    id!:number
+    name!:String
+    oprice!:number
+    offprice!:number
+    discount!:String
+    delivery!:String
+    rating!:String
+    review!:String
+    addtocart!:boolean
+    buynow!:boolean
+    sprice!:number
+     mprice!:number
+      lprice!:number
+       xlprice!:number
+        xxlprice!:number
+ xxsprice!:number
+ xsprice!:number
+ kurtafabric!:String
+bottomfabric!:String
+dupatfabric!:String
+kurtacolor!:String
+bottomcolor!:String
+dupatacolor!:String
+neck!:String
+mainimg!:String
+img1!:String
+img2!:String
+img3!:String
+}

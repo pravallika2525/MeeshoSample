@@ -1,0 +1,22 @@
+<div class="row row-cols-1 row-cols-md-5 g-4">
+    <div class="col" *ngFor="let m of meesho">
+        <div class="card">
+            <img [src]="m.mainimg" alt="{{m.name}}">
+            <div class="det">
+
+
+                <p>{{m.name}}</p>
+                <div class="price">
+                    <h5>{{m.offprice}}</h5>
+                    <p><del>{{m.oprice}}</del></p>
+                    <h6 style="color: green;">{{m.discount}}</h6>
+                </div>
+                <p>{{m.delivery}}</p>
+                <div class="rating">
+                    <h4>{{m.rating}}★</h4>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,16 @@
+<body>
+    <h2><i>Product Registration</i></h2>
+    <form [formGroup]="formgroup" (ngSubmit)="onsubmit()">
+        <input type="text" placeholder="Enter Product id" formControlName="id"><br><br>
+        <input type="text" placeholder="Enter Product name" formControlName="name"><br><br>
+        <input type="text" placeholder="Enter Product mainimg" formControlName="mainimg"><br><br>
+        <input type="number" placeholder="Enter Product oprice" formControlName="oprice"><br><br>
+        <input type="number" placeholder="Enter Product offprice" formControlName="offprice"><br><br>
+        <input type="number" placeholder="Enter Product rating" formControlName="rating"><br><br>
+        <input type="text" placeholder="Enter Product review" formControlName="review"><br><br>
+        <input type="number" placeholder="Enter Product discount" formControlName="discount"><br><br>
+        <input type="text" placeholder="Enter Product delivery" formControlName="delivery"><br><br>
+
+        <button type="submit" [disabled]="formgroup.invalid">Submit</button>
+    </form>
+</body>

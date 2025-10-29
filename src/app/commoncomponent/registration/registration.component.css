@@ -1,0 +1,31 @@
+    input {
+        width: 400px;
+        height: 50px;
+        border: solid 1px black;
+    }
+    
+    button {
+        width: 400px;
+        height: 50px;
+        border: solid 1px black;
+        background-color: rgb(73, 129, 73);
+    }
+    
+    button:active {
+        background-color: rgb(1, 243, 1);
+    }
+    
+    body {
+        background-image: url("https://externlabs.com/blogs/wp-content/uploads/2022/09/eCommerce-Reseller-App.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    
+    form {
+        padding: 0px 0px 130px 150px;
+    }
+    
+    h2 {
+        color: rgb(255, 0, 34);
+        padding-left: 180px;
+    }
